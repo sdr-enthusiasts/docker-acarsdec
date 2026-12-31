@@ -33,3 +33,15 @@ rootfs/webapp/data/metadata.json
 rootfs/webapp/data/ground-stations.json
 libseccomp2-checker.sh
 source-stubs/
+
+# Nix dev shell, direnv and local tooling
+.direnv
+flake.nix
+flake.lock
+.envrc
+.dictionary.txt
+renovate.json
+
+# Documentation and licensing
+*.md
+*.MD
